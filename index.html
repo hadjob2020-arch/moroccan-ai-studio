@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moroccan AI Studio</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#090d19;
+ color:white;
+}
+header{
+ padding:22px;
+ background:#111a2c;
+ border-bottom:1px solid #293653;
+}
+.logo{font-size:23px;font-weight:bold;color:#55d9ff}
+.logo span{color:#b78aff}
+main{padding:22px;max-width:850px;margin:auto}
+h1{font-size:32px}
+p{color:#aebbd0;line-height:1.6}
+.panel{
+ background:#131e32;
+ border:1px solid #293b58;
+ border-radius:16px;
+ padding:18px;
+ margin:18px 0;
+}
+textarea{
+ width:100%;min-height:120px;
+ background:#091222;color:white;
+ border:1px solid #40516e;
+ border-radius:10px;padding:14px;
+ font-size:16px;
+}
+button{
+ background:linear-gradient(90deg,#168edb,#8656df);
+ border:0;border-radius:10px;
+ padding:14px 20px;color:white;
+ font-size:16px;font-weight:bold;
+ width:100%;margin-top:12px;
+}
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tool{
+ background:#1c2b44;padding:18px;
+ border-radius:12px;text-align:center;
+}
+footer{text-align:center;padding:25px;color:#7889a5}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">✦ MOROCCAN <span>AI STUDIO</span></div>
+ <p>One Studio. Unlimited Possibilities.</p>
+</header>
+<main>
+ <h1>Bienvenue dans votre Studio IA</h1>
+ <p>Une plateforme intelligente pour créer, imaginer, analyser et produire.</p>
+
+ <section class="panel">
+  <h2>✦ Assistant IA</h2>
+  <textarea id="prompt" placeholder="Que souhaitez-vous créer aujourd'hui ?"></textarea>
+  <button onclick="runAI()">Lancer la création</button>
+  <p id="result">Votre espace de création vous attend.</p>
+ </section>
+
+ <h2>Vos outils intelligents</h2>
+ <div class="tools">
+  <div class="tool">✍️<br>Rédaction IA</div>
+  <div class="tool">🎨<br>Création d'images</div>
+  <div class="tool">💻<br>Programmation</div>
+  <div class="tool">🎵<br>Musique IA</div>
+  <div class="tool">🎬<br>Vidéo IA</div>
+  <div class="tool">🌍<br>Traduction</div>
+  <div class="tool">📄<br>Documents</div>
+  <div class="tool">🧠<br>Analyse intelligente</div>
+ </div>
+</main>
+<footer> MOROCCAN AI STUDIO © 2026 </footer>
+<script>
+function runAI(){
+ const p=document.getElementById('prompt').value.trim();
+ const r=document.getElementById('result');
+ if(!p){r.textContent="Écrivez d'abord votre demande.";return;}
+ r.textContent="Interface prête. Le moteur IA sera connecté dans la prochaine étape.";
+}
+</script>
+</body>
+</html>.
